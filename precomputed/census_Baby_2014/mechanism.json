@@ -1,0 +1,95 @@
+{
+  "before_5core": {
+    "image_missing": {
+      "n_positive": 63,
+      "auc_mean": 0.96,
+      "auc_std": 0.011,
+      "null_auc_mean": 0.479,
+      "standardized_coefs": {
+        "log_pop": 1.151,
+        "log_age": -0.863,
+        "price_missing": 2.353,
+        "log_price": -0.103,
+        "avg_rating": 0.226
+      },
+      "verdict": "NOT MCAR (predictable)"
+    },
+    "text_missing": {
+      "n_positive": 6375,
+      "auc_mean": 0.648,
+      "auc_std": 0.011,
+      "null_auc_mean": 0.492,
+      "standardized_coefs": {
+        "log_pop": 0.015,
+        "log_age": -0.022,
+        "price_missing": 0.587,
+        "log_price": 0.056,
+        "avg_rating": 0.0
+      },
+      "verdict": "NOT MCAR (predictable)"
+    },
+    "any_missing": {
+      "n_positive": 6375,
+      "auc_mean": 0.648,
+      "auc_std": 0.011,
+      "null_auc_mean": 0.503,
+      "standardized_coefs": {
+        "log_pop": 0.015,
+        "log_age": -0.022,
+        "price_missing": 0.587,
+        "log_price": 0.056,
+        "avg_rating": 0.0
+      },
+      "verdict": "NOT MCAR (predictable)"
+    }
+  },
+  "after_5core": {
+    "image_missing": {
+      "n_positive": 13,
+      "auc_mean": 0.996,
+      "auc_std": 0.003,
+      "null_auc_mean": 0.423,
+      "standardized_coefs": {
+        "log_pop": 0.644,
+        "log_age": -0.778,
+        "price_missing": 1.386,
+        "log_price": -0.153,
+        "avg_rating": 0.284
+      },
+      "verdict": "underpowered (<50 missing items); read the decile table instead"
+    },
+    "text_missing": {
+      "n_positive": 664,
+      "auc_mean": 0.771,
+      "auc_std": 0.012,
+      "null_auc_mean": 0.498,
+      "standardized_coefs": {
+        "log_pop": 0.613,
+        "log_age": -0.81,
+        "price_missing": 0.368,
+        "log_price": 0.485,
+        "avg_rating": -0.112
+      },
+      "verdict": "NOT MCAR (predictable)"
+    },
+    "any_missing": {
+      "n_positive": 664,
+      "auc_mean": 0.771,
+      "auc_std": 0.012,
+      "null_auc_mean": 0.494,
+      "standardized_coefs": {
+        "log_pop": 0.613,
+        "log_age": -0.81,
+        "price_missing": 0.368,
+        "log_price": 0.485,
+        "avg_rating": -0.112
+      },
+      "verdict": "NOT MCAR (predictable)"
+    }
+  },
+  "items_rated_without_metadata": 0,
+  "items_rated": 64426,
+  "core_users": 19445,
+  "core_items": 7050,
+  "core_interactions": 160792
+}

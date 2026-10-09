@@ -1,0 +1,11 @@
+# Python 3.10 recommended. MMRec needs the numpy/scipy pins below (it uses np.float and scipy's dok_matrix._update).
+numpy==1.23.5
+scipy==1.10.1
+pandas==1.5.3
+scikit-learn==1.2.2
+pyyaml>=6.0
+matplotlib>=3.6
+requests>=2.28          # only for census/check_image_urls.py
+# torch: install the build that matches your CUDA version, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+# (any torch 1.11+ or 2.x works with MMRec's FREEDOM, LGMRec and LightGCN)

@@ -1,0 +1,262 @@
+{
+  "fig2": {
+    "baby|random|0.2": {
+      "lgcn_raw": 1.001,
+      "lgcn_F": 0.895,
+      "lgcn_F_min": 0.89,
+      "lgcn_F_max": 0.903,
+      "lgcn_pop": 1.012,
+      "lgcn_cat": NaN,
+      "lgm_raw": 1.378,
+      "lgm_cf": 1.379
+    },
+    "baby|random|0.4": {
+      "lgcn_raw": 0.947,
+      "lgcn_F": 0.936,
+      "lgcn_F_min": 0.93,
+      "lgcn_F_max": 0.94,
+      "lgcn_pop": 0.964,
+      "lgcn_cat": NaN,
+      "lgm_raw": 1.251,
+      "lgm_cf": 1.327
+    },
+    "baby|random|0.6": {
+      "lgcn_raw": 0.989,
+      "lgcn_F": 0.937,
+      "lgcn_F_min": 0.935,
+      "lgcn_F_max": 0.94,
+      "lgcn_pop": 0.994,
+      "lgcn_cat": NaN,
+      "lgm_raw": 1.222,
+      "lgm_cf": 1.239
+    },
+    "baby|realistic|0.2": {
+      "lgcn_raw": 1.87,
+      "lgcn_F": 0.13,
+      "lgcn_F_min": 0.115,
+      "lgcn_F_max": 0.146,
+      "lgcn_pop": 1.276,
+      "lgcn_cat": NaN,
+      "lgm_raw": 2.295,
+      "lgm_cf": 1.255
+    },
+    "baby|realistic|0.4": {
+      "lgcn_raw": 1.561,
+      "lgcn_F": 0.439,
+      "lgcn_F_min": 0.43,
+      "lgcn_F_max": 0.45,
+      "lgcn_pop": 1.211,
+      "lgcn_cat": NaN,
+      "lgm_raw": 1.791,
+      "lgm_cf": 1.152
+    },
+    "baby|realistic|0.6": {
+      "lgcn_raw": 1.281,
+      "lgcn_F": 0.719,
+      "lgcn_F_min": 0.711,
+      "lgcn_F_max": 0.728,
+      "lgcn_pop": 1.113,
+      "lgcn_cat": NaN,
+      "lgm_raw": 1.416,
+      "lgm_cf": 1.134
+    },
+    "baby|natural|nat": {
+      "lgcn_raw": 1.767,
+      "lgcn_F": 0.233,
+      "lgcn_F_min": 0.205,
+      "lgcn_F_max": 0.286,
+      "lgcn_pop": 1.042,
+      "lgcn_cat": NaN,
+      "lgm_raw": 2.336,
+      "lgm_cf": 1.401
+    },
+    "sports|random|0.2": {
+      "lgcn_raw": 1.091,
+      "lgcn_F": 0.908,
+      "lgcn_F_min": 0.903,
+      "lgcn_F_max": 0.914,
+      "lgcn_pop": 1.074,
+      "lgcn_cat": 1.09,
+      "lgm_raw": 1.271,
+      "lgm_cf": 1.155
+    },
+    "sports|random|0.4": {
+      "lgcn_raw": 1.018,
+      "lgcn_F": 0.976,
+      "lgcn_F_min": 0.974,
+      "lgcn_F_max": 0.978,
+      "lgcn_pop": 1.031,
+      "lgcn_cat": 1.019,
+      "lgm_raw": 1.161,
+      "lgm_cf": 1.132
+    },
+    "sports|random|0.6": {
+      "lgcn_raw": 1.0,
+      "lgcn_F": 0.97,
+      "lgcn_F_min": 0.968,
+      "lgcn_F_max": 0.971,
+      "lgcn_pop": 0.992,
+      "lgcn_cat": 1.0,
+      "lgm_raw": 1.121,
+      "lgm_cf": 1.124
+    },
+    "sports|realistic|0.2": {
+      "lgcn_raw": 1.102,
+      "lgcn_F": 0.898,
+      "lgcn_F_min": 0.892,
+      "lgcn_F_max": 0.905,
+      "lgcn_pop": 1.072,
+      "lgcn_cat": 1.229,
+      "lgm_raw": 1.238,
+      "lgm_cf": 1.119
+    },
+    "sports|realistic|0.4": {
+      "lgcn_raw": 1.074,
+      "lgcn_F": 0.926,
+      "lgcn_F_min": 0.921,
+      "lgcn_F_max": 0.93,
+      "lgcn_pop": 1.063,
+      "lgcn_cat": 1.127,
+      "lgm_raw": 1.201,
+      "lgm_cf": 1.125
+    },
+    "sports|realistic|0.6": {
+      "lgcn_raw": 1.032,
+      "lgcn_F": 0.968,
+      "lgcn_F_min": 0.967,
+      "lgcn_F_max": 0.969,
+      "lgcn_pop": 1.018,
+      "lgcn_cat": 1.051,
+      "lgm_raw": 1.144,
+      "lgm_cf": 1.106
+    },
+    "sports|natural|nat": {
+      "lgcn_raw": 1.187,
+      "lgcn_F": 0.813,
+      "lgcn_F_min": 0.788,
+      "lgcn_F_max": 0.828,
+      "lgcn_pop": 1.177,
+      "lgcn_cat": 1.642,
+      "lgm_raw": 1.347,
+      "lgm_cf": 1.028
+    }
+  },
+  "signtest|realistic - random|baby": {
+    "negative": 14,
+    "n": 15,
+    "p": 0.0009765625,
+    "mean_diff_pct": -1.1880025453442247
+  },
+  "signtest|realistic - random|sports": {
+    "negative": 7,
+    "n": 15,
+    "p": 1.0,
+    "mean_diff_pct": -0.05535861465565573
+  },
+  "signtest|natural - random_natrate|baby": {
+    "negative": 4,
+    "n": 5,
+    "p": 0.375,
+    "mean_diff_pct": -0.4034928483247116
+  },
+  "signtest|natural - random_natrate|sports": {
+    "negative": 1,
+    "n": 5,
+    "p": 0.375,
+    "mean_diff_pct": 0.5747847883666932
+  },
+  "unmasked": {
+    "baby|FREEDOM": {
+      "mean": 0.09801481034702937,
+      "std": 0.00045875846764521707
+    },
+    "baby|LGMRec": {
+      "mean": 0.09829462053427078,
+      "std": 0.002576402644070806
+    },
+    "baby|LightGCN": {
+      "mean": 0.07452788975545467,
+      "std": 0.0008395443058747624
+    },
+    "sports|FREEDOM": {
+      "mean": 0.10711681308414271,
+      "std": 0.0010538991109758443
+    },
+    "sports|LGMRec": {
+      "mean": 0.10590041545642982,
+      "std": 0.0007377187702410847
+    },
+    "sports|LightGCN": {
+      "mean": 0.08564516807465848,
+      "std": 0.0006719643866171442
+    }
+  },
+  "flips": {
+    "significant": 0,
+    "pairs": 72
+  },
+  "gap_change_significant": {
+    "n": 4,
+    "of": 36
+  },
+  "kendall_tau_eq_1": {
+    "n": 9,
+    "of": 12
+  },
+  "best_imputer_counts": {
+    "mean": 3,
+    "multihop": 29
+  },
+  "image_loss": {
+    "baby|FREEDOM|0.2": 0.26,
+    "baby|FREEDOM|0.4": 0.19,
+    "baby|FREEDOM|0.6": 0.49,
+    "baby|LGMRec|0.2": 3.34,
+    "baby|LGMRec|0.4": 4.94,
+    "baby|LGMRec|0.6": 7.18,
+    "sports|FREEDOM|0.2": 0.16,
+    "sports|FREEDOM|0.4": -0.03,
+    "sports|FREEDOM|0.6": 0.12,
+    "sports|LGMRec|0.2": 0.13,
+    "sports|LGMRec|0.4": 1.0,
+    "sports|LGMRec|0.6": 2.78
+  },
+  "freedom_zeros_loss_range": [
+    19.5,
+    23.1
+  ],
+  "counterfactual_ER": {
+    "baby|FREEDOM|natural|nat": 1.21,
+    "baby|FREEDOM|random|0.2": 1.073,
+    "baby|FREEDOM|random|0.4": 1.028,
+    "baby|FREEDOM|random|0.6": 1.015,
+    "baby|FREEDOM|random_natrate|nat": 1.118,
+    "baby|FREEDOM|realistic|0.2": 1.172,
+    "baby|FREEDOM|realistic|0.4": 1.079,
+    "baby|FREEDOM|realistic|0.6": 1.042,
+    "baby|LGMRec|natural|nat": 1.401,
+    "baby|LGMRec|random|0.2": 1.379,
+    "baby|LGMRec|random|0.4": 1.327,
+    "baby|LGMRec|random|0.6": 1.239,
+    "baby|LGMRec|random_natrate|nat": 1.385,
+    "baby|LGMRec|realistic|0.2": 1.255,
+    "baby|LGMRec|realistic|0.4": 1.152,
+    "baby|LGMRec|realistic|0.6": 1.134,
+    "sports|FREEDOM|natural|nat": 0.98,
+    "sports|FREEDOM|random|0.2": 0.993,
+    "sports|FREEDOM|random|0.4": 0.978,
+    "sports|FREEDOM|random|0.6": 0.974,
+    "sports|FREEDOM|random_natrate|nat": 1.024,
+    "sports|FREEDOM|realistic|0.2": 1.005,
+    "sports|FREEDOM|realistic|0.4": 0.989,
+    "sports|FREEDOM|realistic|0.6": 0.976,
+    "sports|LGMRec|natural|nat": 1.028,
+    "sports|LGMRec|random|0.2": 1.155,
+    "sports|LGMRec|random|0.4": 1.132,
+    "sports|LGMRec|random|0.6": 1.124,
+    "sports|LGMRec|random_natrate|nat": 1.161,
+    "sports|LGMRec|realistic|0.2": 1.119,
+    "sports|LGMRec|realistic|0.4": 1.125,
+    "sports|LGMRec|realistic|0.6": 1.106
+  }
+}

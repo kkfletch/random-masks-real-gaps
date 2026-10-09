@@ -1,0 +1,23 @@
+\begin{table}[t]
+\caption{Recall@20 loss (\%) relative to the unmasked model when item text is masked, averaged over imputers and
+5 masks per cell. Rnd = random mask, Rea = realistic mask at the same rate; Real = the items that truly lack a
+description (9.4\% of Baby, 14.5\% of Sports) vs.\ random masks of the same size. $^{*}$: the realistic mask costs
+more than the random one for at least one imputer (paired 95\% user-bootstrap CI below zero) and less for none.
+Zero imputation is excluded for FREEDOM because it breaks the model's feature graph (Sect.~5.3).}
+\label{tab:loss}
+\centering
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{llc cc cc cc cc}
+\toprule
+& & Unmasked & \multicolumn{2}{c}{20\%} & \multicolumn{2}{c}{40\%} & \multicolumn{2}{c}{60\%} & \multicolumn{2}{c}{Real} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Data & Model & R@20 & Rnd & Rea & Rnd & Rea & Rnd & Rea & Rnd & Real \\
+\midrule
+Baby & FREEDOM & 0.0980 & 6.5 & 8.9$^{*}$ & 12.3 & 13.0$^{*}$ & 16.1 & 17.6$^{*}$ & 4.6 & 4.2 \\
+Baby & LGMRec & 0.0983 & 4.7 & 5.4 & 7.7 & 8.6 & 11.1 & 12.4 & 3.1 & 4.1 \\
+\midrule
+Sports & FREEDOM & 0.1071 & 5.2 & 5.5 & 10.1 & 10.4 & 13.9 & 14.8$^{*}$ & 4.5 & 3.6 \\
+Sports & LGMRec & 0.1059 & 1.9 & 2.0 & 4.8 & 4.0 & 7.5 & 7.6 & 1.7 & 1.4 \\
+\bottomrule
+\end{tabular}
+\end{table}

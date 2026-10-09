@@ -1,0 +1,68 @@
+# Experiment configuration for "Random Masks, Real Gaps" (ECIR 2027 short paper submission).
+# Paths are relative to this repository unless absolute.
+
+mmrec_root: ../MMRec            # clone of https://github.com/enoche/MMRec (developed against commit c68ee7c)
+work_dir: work                  # items tables, masks, graphs (small)
+results_dir: results            # one folder per run + aggregated tables
+
+datasets:                       # MMRec dataset names (folders under <mmrec_root>/data/)
+  baby:
+    census: precomputed/baby_census_items.csv.gz
+    mapping_fallback: precomputed/baby_i_id_mapping_reconstructed.csv
+  sports:
+    census: precomputed/sports_census_items.csv.gz
+    mapping_fallback: precomputed/sports_i_id_mapping_reconstructed.csv
+
+backbones: [FREEDOM, LGMRec]    # multimodal models in the grid
+reference_model: LightGCN       # never sees modalities; popularity-bias reference for exposure metrics
+
+imputers: [zeros, mean, multihop]
+imputer_params:
+  top_k: 20                     # neighbors per item in the co-interaction graph (train split only)
+  layers: 20                    # feature-propagation iterations for multihop
+
+rates: [0.2, 0.4, 0.6]          # share of items whose modality is removed (item-level, matched exactly)
+mask_seeds: [1, 2, 3, 4, 5]
+modalities:                     # which mask types to run for each modality
+  text: [random, realistic]
+  image: [random]
+image_realistic_whatif: false   # true = also mask images with the text-fitted mechanism (label as what-if)
+natural_anchor: true            # also run the real missing-description mask vs. random at the same rate
+
+train_seed: 999                 # MMRec default seed, used for every grid run
+ref_seeds: [1000, 1001]         # extra unmasked runs to measure training-seed noise
+topk_save: 20                   # length of saved recommendation lists (metrics use K = 10, 20)
+eval_k: [10, 20]
+
+mask_mechanism:                 # realistic mask = logistic model of the natural missing-description indicator
+  target: desc_missing
+  covariates: [log_pop, log_pop_core, log_age, price_missing, log_price, avg_rating, category]
+  top_categories: 20
+
+# Hyperparameters are tuned once per dataset x model on unmasked data (validation Recall@20),
+# then held fixed for every masked run. Grids follow MMRec's own model yaml files.
+hparam_grids:
+  FREEDOM:
+    dropout: [0.8, 0.9]
+    reg_weight: [0.0, 1.0e-5, 1.0e-4, 1.0e-3]
+  LGMRec:
+    baby:   {n_ui_layers: [2], n_mm_layers: [2], n_hyper_layer: [1], hyper_num: [4], keep_rate: [0.5], alpha: [0.3], cl_weight: [1.0e-4], reg_weight: [1.0e-6]}
+    sports: {n_ui_layers: [2], n_mm_layers: [2], n_hyper_layer: [1], hyper_num: [4], keep_rate: [0.4], alpha: [0.6], cl_weight: [1.0e-4], reg_weight: [1.0e-6]}
+  LightGCN:
+    n_layers: [2, 3]
+    reg_weight: [1.0e-4, 1.0e-3, 1.0e-2]
+
+published_targets:              # unmasked test results reported in the literature (reproduction check C1)
+  baby:
+    FREEDOM: {Recall@20: 0.0992, NDCG@20: 0.0424}
+    LGMRec:  {Recall@20: 0.1002, NDCG@20: 0.0440}
+  sports:
+    FREEDOM: {Recall@20: 0.1089, NDCG@20: 0.0481}
+    LGMRec:  {Recall@20: 0.1068, NDCG@20: 0.0480}
+
+# Run order inside the main grid (lower number runs first), so the most important results arrive first.
+priorities:
+  text_rate_0.4: 1
+  natural_anchor: 1
+  text_other_rates: 2
+  image: 3

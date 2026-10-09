@@ -1,0 +1,32 @@
+baby:
+  FREEDOM:
+    dropout: 0.8
+    reg_weight: 0.001
+  LGMRec:
+    alpha: 0.3
+    cl_weight: 0.0001
+    hyper_num: 4
+    keep_rate: 0.5
+    n_hyper_layer: 1
+    n_mm_layers: 2
+    n_ui_layers: 2
+    reg_weight: 1.0e-06
+  LightGCN:
+    n_layers: 3
+    reg_weight: 0.0001
+sports:
+  FREEDOM:
+    dropout: 0.8
+    reg_weight: 0.001
+  LGMRec:
+    alpha: 0.6
+    cl_weight: 0.0001
+    hyper_num: 4
+    keep_rate: 0.4
+    n_hyper_layer: 1
+    n_mm_layers: 2
+    n_ui_layers: 2
+    reg_weight: 1.0e-06
+  LightGCN:
+    n_layers: 3
+    reg_weight: 0.001

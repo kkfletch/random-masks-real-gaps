@@ -1,0 +1,7 @@
+dataset,model,hparams,Recall@20,NDCG@20,minutes_per_run,epochs,published_Recall@20,rel_diff_%,within_3%
+baby,FREEDOM,"{""dropout"": 0.8, ""reg_weight"": 0.001}",0.0984,0.0421,11.2,136,0.0992,-0.8,True
+baby,LGMRec,"{""n_ui_layers"": 2, ""n_mm_layers"": 2, ""n_hyper_layer"": 1, ""hyper_num"": 4, ""keep_rate"": 0.5, ""alpha"": 0.3, ""cl_weight"": 0.0001, ""reg_weight"": 1e-06}",0.1012,0.0446,5.9,67,0.1002,1.0,True
+baby,LightGCN,"{""n_layers"": 3, ""reg_weight"": 0.0001}",0.0748,0.0325,8.5,106,,,
+sports,FREEDOM,"{""dropout"": 0.8, ""reg_weight"": 0.001}",0.1065,0.0474,38.4,249,0.1089,-2.2,True
+sports,LGMRec,"{""n_ui_layers"": 2, ""n_mm_layers"": 2, ""n_hyper_layer"": 1, ""hyper_num"": 4, ""keep_rate"": 0.4, ""alpha"": 0.6, ""cl_weight"": 0.0001, ""reg_weight"": 1e-06}",0.106,0.0473,17.6,88,0.1068,-0.7,True
+sports,LightGCN,"{""n_layers"": 3, ""reg_weight"": 0.001}",0.0849,0.0378,16.1,137,,,

@@ -1,0 +1,25 @@
+{
+  "mapping_source": "official i_id_mapping.csv",
+  "n_items_inter": 7050,
+  "n_items_mapping": 7050,
+  "items_missing_from_census": 0,
+  "share_items_count_agrees": 1.0,
+  "natural_desc_missing_rate": 0.0942,
+  "natural_text_missing_rate": 0.0942,
+  "natural_image_missing_rate": 0.0018,
+  "mechanism": {
+    "target": "desc_missing",
+    "n_items": 7050,
+    "natural_rate": 0.09418439716312056,
+    "cv_auc_mean": 0.7779824029508096,
+    "cv_auc_std": 0.008517005614086672,
+    "coefficients": {
+      "log_pop": 0.1206,
+      "log_pop_core": 0.5389,
+      "log_age": -0.7509,
+      "price_missing": 0.3923,
+      "log_price": 0.5759,
+      "avg_rating": -0.1625
+    }
+  }
+}

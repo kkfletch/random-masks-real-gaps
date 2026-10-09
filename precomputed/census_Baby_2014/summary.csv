@@ -1,0 +1,17 @@
+,before 5-core,after 5-core
+n_items,64426.0,7050.0
+image_missing (n),63.0,13.0
+image_missing (%),0.1,0.18
+desc_missing (n),6375.0,664.0
+desc_missing (%),9.9,9.42
+desc_missing_tkde (n),6406.0,667.0
+desc_missing_tkde (%),9.94,9.46
+text_missing (n),6375.0,664.0
+text_missing (%),9.9,9.42
+title_missing (n),65.0,13.0
+title_missing (%),0.1,0.18
+any_missing (n),6375.0,664.0
+any_missing (%),9.9,9.42
+image_missing: share removed by 5-core (%),79.37,
+text_missing: share removed by 5-core (%),89.58,
+any_missing: share removed by 5-core (%),89.58,

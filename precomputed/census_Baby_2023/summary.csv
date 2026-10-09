@@ -1,0 +1,19 @@
+,before 5-core,after 5-core
+n_items,217654.0,36013.0
+image_missing (n),10.0,4.0
+image_missing (%),0.0,0.01
+desc_missing (n),90547.0,14839.0
+desc_missing (%),41.6,41.2
+desc_missing_tkde (n),90763.0,14892.0
+desc_missing_tkde (%),41.7,41.35
+feat_missing (n),46805.0,2839.0
+feat_missing (%),21.5,7.88
+text_missing (n),38607.0,2349.0
+text_missing (%),17.74,6.52
+title_missing (n),18.0,4.0
+title_missing (%),0.01,0.01
+any_missing (n),38607.0,2349.0
+any_missing (%),17.74,6.52
+image_missing: share removed by 5-core (%),60.0,
+text_missing: share removed by 5-core (%),93.92,
+any_missing: share removed by 5-core (%),93.92,

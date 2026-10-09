@@ -1,0 +1,84 @@
+{
+  "before_5core": {
+    "image_missing": {
+      "n_positive": 10,
+      "auc_mean": 0.78,
+      "auc_std": 0.15,
+      "null_auc_mean": 0.733,
+      "standardized_coefs": {
+        "log_pop": 0.268,
+        "log_age": -0.201,
+        "price_missing": 0.122,
+        "log_price": 0.073,
+        "avg_rating": 0.073
+      },
+      "verdict": "underpowered (<50 missing items); read the decile table instead"
+    },
+    "text_missing": {
+      "n_positive": 38607,
+      "auc_mean": 0.757,
+      "auc_std": 0.002,
+      "null_auc_mean": 0.501,
+      "standardized_coefs": {
+        "log_pop": -0.315,
+        "log_age": 0.197,
+        "price_missing": 0.894,
+        "log_price": -0.012,
+        "avg_rating": -0.098
+      },
+      "verdict": "NOT MCAR (predictable)"
+    },
+    "any_missing": {
+      "n_positive": 38607,
+      "auc_mean": 0.757,
+      "auc_std": 0.002,
+      "null_auc_mean": 0.5,
+      "standardized_coefs": {
+        "log_pop": -0.315,
+        "log_age": 0.197,
+        "price_missing": 0.894,
+        "log_price": -0.012,
+        "avg_rating": -0.098
+      },
+      "verdict": "NOT MCAR (predictable)"
+    }
+  },
+  "after_5core": {
+    "image_missing": {
+      "note": "too few positives/negatives (4/36013) for a CV AUC"
+    },
+    "text_missing": {
+      "n_positive": 2349,
+      "auc_mean": 0.795,
+      "auc_std": 0.004,
+      "null_auc_mean": 0.502,
+      "standardized_coefs": {
+        "log_pop": -0.247,
+        "log_age": -0.023,
+        "price_missing": 1.019,
+        "log_price": -0.084,
+        "avg_rating": -0.036
+      },
+      "verdict": "NOT MCAR (predictable)"
+    },
+    "any_missing": {
+      "n_positive": 2349,
+      "auc_mean": 0.795,
+      "auc_std": 0.004,
+      "null_auc_mean": 0.488,
+      "standardized_coefs": {
+        "log_pop": -0.247,
+        "log_age": -0.023,
+        "price_missing": 1.019,
+        "log_price": -0.084,
+        "avg_rating": -0.036
+      },
+      "verdict": "NOT MCAR (predictable)"
+    }
+  },
+  "items_rated_without_metadata": 0,
+  "items_rated": 217654,
+  "core_users": 150777,
+  "core_items": 36013,
+  "core_interactions": 1241083
+}

@@ -1,0 +1,60 @@
+{
+ "Baby_2014": {
+  "n_items": 7050,
+  "text_missing_%": 9.4,
+  "description_missing_%": 9.4,
+  "image_missing_%": 0.18,
+  "cv_auc": 0.778,
+  "cv_auc_shuffled_labels": 0.499,
+  "text_missing_%_by_popularity_tercile": {
+   "tail": 6.0,
+   "mid": 8.0,
+   "head": 14.3
+  },
+  "text_missing_%_newest_head": 27.9,
+  "text_missing_%_oldest_tail": 3.9
+ },
+ "Sports_2014": {
+  "n_items": 18357,
+  "text_missing_%": 14.5,
+  "description_missing_%": 14.5,
+  "image_missing_%": 0.17,
+  "cv_auc": 0.751,
+  "cv_auc_shuffled_labels": 0.51,
+  "text_missing_%_by_popularity_tercile": {
+   "tail": 14.4,
+   "mid": 14.6,
+   "head": 14.5
+  },
+  "text_missing_%_newest_head": 15.8,
+  "text_missing_%_oldest_tail": 16.1,
+  "text_missing_%_by_category": {
+   "Other Sports": 5.6,
+   "Paintball & Airsoft": 6.4,
+   "Hunting & Fishing": 6.5,
+   "Outdoor Gear": 9.5,
+   "Boating & Water Sports": 12.3,
+   "Cycling": 15.1,
+   "Exercise & Fitness": 19.0,
+   "Sports & Outdoors": 22.0,
+   "Team Sports": 22.3,
+   "Accessories": 44.8,
+   "Clothing": 73.2
+  }
+ },
+ "Baby_2023": {
+  "n_items": 36013,
+  "text_missing_%": 6.5,
+  "description_missing_%": 41.2,
+  "image_missing_%": 0.01,
+  "cv_auc": 0.804,
+  "cv_auc_shuffled_labels": 0.503,
+  "text_missing_%_by_popularity_tercile": {
+   "tail": 9.3,
+   "mid": 7.0,
+   "head": 3.2
+  },
+  "text_missing_%_newest_head": 3.5,
+  "text_missing_%_oldest_tail": 7.3
+ }
+}

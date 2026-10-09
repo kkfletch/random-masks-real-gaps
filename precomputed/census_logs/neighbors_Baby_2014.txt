@@ -1,0 +1,5 @@
+Baby_2014: overall text-missing rate 9.4%
+  share of top-20 neighbors missing text | item missing text:     23.3%
+  share of top-20 neighbors missing text | item NOT missing text: 11.7%
+  same statistic under random masking at the same rate:           9.3% (5 draws)
+  items missing text whose top-20 neighbors are ALL missing: 0.0%
